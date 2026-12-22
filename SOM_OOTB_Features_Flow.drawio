@@ -1,0 +1,214 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="SOM OOTB Process Flow" id="0">
+    <mxGraphModel dx="699" dy="347" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3864;strokeColor=#1F3864;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=17;fontStyle=1" value="ServiceNow SOM  —  Out-of-the-Box Process Flow  (Lead → Opportunity → Quote → Order)" vertex="1">
+          <mxGeometry height="40" width="1080.09" x="149.91" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-46" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-48" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-85" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#375623;strokeColor=#375623;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=15;fontStyle=1" value="1. LEAD MANAGEMENT" vertex="1">
+          <mxGeometry height="46" width="1080.09" x="149.91" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#1F4E79&quot;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Lead intake form (Interceptor form + Details)&lt;br&gt;• Emails&lt;br&gt;• Catalog + line items&lt;br&gt;• Follow-up tasks &amp;amp; appointments&lt;br&gt;• Meetings + Touchpoints&lt;br&gt;• Lead → Opportunity conversion flow (B2B / B2C)" vertex="1">
+          <mxGeometry height="113" width="365" x="155.91" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#375623&quot;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Lead Rating, Source, Score&lt;br&gt;• Lead Group&lt;br&gt;• Owner&lt;br&gt;•&amp;nbsp;&amp;nbsp;Last Name&lt;br&gt;•&amp;nbsp;&amp;nbsp;Description" vertex="1">
+          <mxGeometry height="105" width="236" x="571.96" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C55A11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#843C0C&quot;&gt;AUTOMATIONS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Inbound email lead creation&lt;br&gt;• Notifications, Lead Assignment&lt;br&gt;• Task creation, UI Policies&lt;br&gt;• Landing Page" vertex="1">
+          <mxGeometry height="91" width="239" x="840.25" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-54" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-55" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-86" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-57">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F4E79;strokeColor=#1F4E79;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=15;fontStyle=1" value="2. OPPORTUNITY MANAGEMENT" vertex="1">
+          <mxGeometry height="46" width="1084.09" x="149.91" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#1F4E79&#39;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Playbooks (if new business sales cycle type)&lt;br&gt;• Form details&lt;br&gt;• Catalog and line items&lt;br&gt;• Follow-up tasks and appointments&lt;br&gt;• Emails&lt;br&gt;• Meetings, Touchpoints + Allocations&lt;br&gt;• Competitors and Team&lt;br&gt;• Pricing calculations&lt;br&gt;• Opportunity → Quote conversion flow" vertex="1">
+          <mxGeometry height="153" width="365" x="152.91" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#375623&quot;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Estimated Deal Size&lt;br&gt;• Forecast Category&lt;br&gt;•&amp;nbsp;Rating&lt;br&gt;• Price List" vertex="1">
+          <mxGeometry height="105" width="236" x="573.95" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C55A11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#843C0C&#39;&gt;AUTOMATIONS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Inbound email reply&lt;br&gt;• Notifications&lt;br&gt;• Task creation, UI Policies&lt;br&gt;• Landing Page" vertex="1">
+          <mxGeometry height="84" width="243.5" x="842" y="495.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-60" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-61" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-87" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#806000;strokeColor=#806000;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=15;fontStyle=1" value="3. QUOTE MANAGEMENT" vertex="1">
+          <mxGeometry height="46" width="1080.09" x="149.91" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#1F4E79&#39;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Syncs with Opportunity&lt;br&gt;• Catalog + line items&lt;br&gt;• Task creation&lt;br&gt;• Customer Orders&lt;br&gt;• Quote Revision&lt;br&gt;• Document generation and approval&lt;br&gt;• Price adjustments and discounts&lt;br&gt;• Form details&lt;br&gt;• Quote → Order conversion flow" vertex="1">
+          <mxGeometry height="153" width="368" x="152.91" y="786" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#375623&quot;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Price adjustment fields&lt;br&gt;• Quote expiry date&lt;br&gt;• Contract fields&lt;div&gt;• Internal and External Signer&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="236" x="571.9599999999999" y="786" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C55A11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#843C0C&#39;&gt;AUTOMATIONS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Notifications&lt;br&gt;• Task creation&lt;br&gt;• Landing Page" vertex="1">
+          <mxGeometry height="84" width="247.25" x="836.13" y="796.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-68" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-69" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-h3xFJ75MrmhSPdIBcRk-1" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="MtVEhKHQoV8p2JcelwDn-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#7B1E1E;strokeColor=#7B1E1E;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=15;fontStyle=1" value="4. ORDER MANAGEMENT" vertex="1">
+          <mxGeometry height="46" width="1080.09" x="149.91" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#1F4E79&quot;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Catalog + line items&lt;br&gt;• Review, Submit &amp;amp; Approve flow&lt;br&gt;• Decomposition flow → Product / Resource / Service order&lt;br&gt;• Order tasks and fulfillment&lt;br&gt;• Pricing adjustment details, discounts&lt;br&gt;• Characteristics details&lt;br&gt;• Form details&lt;br&gt;• Jeopardy management" vertex="1">
+          <mxGeometry height="141" width="360" x="149.91" y="1107" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#375623&#39;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Pricing fields&lt;br&gt;• Address fields&lt;br&gt;• Order fulfillment fields" vertex="1">
+          <mxGeometry height="113" width="232" x="573.9599999999999" y="1107" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C55A11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&#39;#843C0C&#39;&gt;AUTOMATIONS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Assignment Rules&lt;br&gt;• Notifications&lt;br&gt;• Line Item related list" vertex="1">
+          <mxGeometry height="91" width="247.25" x="837" y="1112" as="geometry" />
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-74" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#1F3864;strokeWidth=3;fontSize=12;fontStyle=1;fontColor=#1F3864;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-56" value="CONVERT LEAD">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="57.63999999999999" y="141" />
+              <mxPoint x="57.63999999999999" y="391.55" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-75" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#1F3864;strokeWidth=3;fontSize=12;fontStyle=1;fontColor=#1F3864;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-63" value="CREATE QUOTE">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="55.11" y="414.48" />
+              <mxPoint x="55.11" y="701.52" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MtVEhKHQoV8p2JcelwDn-76" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#1F3864;strokeWidth=3;fontSize=12;fontStyle=1;fontColor=#1F3864;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="MtVEhKHQoV8p2JcelwDn-70" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;CREATE ORDER">
+          <mxGeometry relative="1" x="-0.0152" y="14" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="53" y="724.55" />
+              <mxPoint x="53" y="1023.18" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-3" edge="1" parent="1" source="sa_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="sa_keys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-4" edge="1" parent="1" source="sa_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sa_feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4472C4;strokeColor=#4472C4;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=13;fontStyle=1" value="5. SALES AGREEMENT" vertex="1">
+          <mxGeometry height="42" width="440" x="1423" y="458" as="geometry" />
+        </mxCell>
+        <mxCell id="sa_edge" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#4472C4;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#4472C4;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="sa_header" value="FROM QUOTE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa_feat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#1F4E79&#39;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Create sales agreement from approved quote&lt;br&gt;• Details tab (related quote, start/end dates)&lt;br&gt;• Sales Agreement Lines (products &amp;amp; services)&lt;br&gt;• Orders tab (orders placed against agreement)&lt;br&gt;• Price List tab (pricing from quote)&lt;br&gt;• Filter catalog by agreement during ordering" vertex="1">
+          <mxGeometry height="108" width="308" x="1423" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="sa_keys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#375623&#39;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Related Quote&lt;br&gt;• Start Date, End Date&lt;br&gt;• Account&lt;br&gt;• Agreement Lines (product, qty, price)" vertex="1">
+          <mxGeometry height="84" width="200" x="1745" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-5" edge="1" parent="1" source="cm_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="cm_feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-6" edge="1" parent="1" source="cm_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="cm_keys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cm_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#548235;strokeColor=#548235;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=13;fontStyle=1" value="6. CONTRACT MANAGEMENT" vertex="1">
+          <mxGeometry height="42" width="440" x="1410" y="777" as="geometry" />
+        </mxCell>
+        <mxCell id="cm_feat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&quot;#1F4E79&quot;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Initiate contract from approved quote&lt;br&gt;• Choose document format, contract type, contract repo&lt;br&gt;• Electronic or wet signature&lt;br&gt;• Contract document generation&amp;nbsp;&lt;br&gt;• Track via Contract Requests tab on quote" vertex="1">
+          <mxGeometry height="91" width="262" x="1442" y="880.5" as="geometry" />
+        </mxCell>
+        <mxCell id="cm_keys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#375623&#39;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Type of paper (Own paper)&lt;br&gt;• Contract type (Sales Contract / Other)&lt;br&gt;• Signature type (Electronic / Wet)&lt;br&gt;• Start Date, End Date" vertex="1">
+          <mxGeometry height="77" width="197" x="1745" y="880.5" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-7" edge="1" parent="1" source="oo_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oo_feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf5nsxazFibKH-Su1kQ4-1" edge="1" parent="1" source="oo_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oo_keys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wf5nsxazFibKH-Su1kQ4-3" edge="1" parent="1" source="oo_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wf5nsxazFibKH-Su1kQ4-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oo_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#843C0C;strokeColor=#843C0C;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=13;fontStyle=1" value="7. ORDER OPERATIONS" vertex="1">
+          <mxGeometry height="42" width="440" x="1410" y="1046" as="geometry" />
+        </mxCell>
+        <mxCell id="oo_edge" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#843C0C;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#843C0C;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="oo_header" value="EXCEPTIONS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oo_feat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#1F4E79&#39;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Order Operations Cases (exception handling)&lt;br&gt;• Lead-to-Cash Process Management dashboard&lt;br&gt;• Case management for order changes/holds/failures&lt;br&gt;• Return Merchandise Authorization (RMA)" vertex="1">
+          <mxGeometry height="132" width="180" x="1403" y="1127" as="geometry" />
+        </mxCell>
+        <mxCell id="oo_keys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#375623&#39;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Case type, State, Priority&lt;br&gt;• Related Order / Order Line&lt;br&gt;• Resolution details" vertex="1">
+          <mxGeometry height="91" width="134" x="1592" y="1127" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-10" edge="1" parent="1" source="macd_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="macd_keys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-11" edge="1" parent="1" source="macd_header" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="macd_feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="macd_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2F5496;strokeColor=#2F5496;fontColor=#FFFFFF;align=center;verticalAlign=middle;fontSize=13;fontStyle=1" value="8. MACD (POST-SALE LIFECYCLE)" vertex="1">
+          <mxGeometry height="42" width="440" x="1410" y="1279" as="geometry" />
+        </mxCell>
+        <mxCell id="macd_feat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DEEBF7;strokeColor=#2E75B6;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#1F4E79&#39;&gt;FEATURES&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Move / Add / Change / Delete (Disconnect)&lt;br&gt;• Suspend &amp;amp; Resume sold products&lt;br&gt;• Change specifications / characteristics / location&lt;br&gt;• Multi-select sold products in one order&lt;br&gt;• Customer Contracts &amp;amp; Entitlements&lt;br&gt;• Entitlement verification" vertex="1">
+          <mxGeometry height="101" width="269" x="1429" y="1376" as="geometry" />
+        </mxCell>
+        <mxCell id="macd_keys" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E2EFDA;strokeColor=#548235;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=10" value="&lt;b&gt;&lt;font color=&#39;#375623&#39;&gt;KEY FIELDS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Order Action (Change/Disconnect/Suspend/Resume)&lt;br&gt;• Account / Consumer&lt;br&gt;• Product Inventory selection&lt;br&gt;• Suspension Start/End dates" vertex="1">
+          <mxGeometry height="96" width="202.5" x="1718" y="1376" as="geometry" />
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-2" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#548235;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#548235;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cm_header" value="INITIATE CONTRACT">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1326.6" y="724.48" />
+              <mxPoint x="1326.6" y="798" />
+            </Array>
+            <mxPoint x="1794" y="6" as="sourcePoint" />
+            <mxPoint x="1691" y="426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="izkHZlZE-VW3sOP-cb57-9" edge="1" parent="1" source="MtVEhKHQoV8p2JcelwDn-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#2F5496;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#2F5496;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="macd_header" value="POST-FULFILLMENT">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1263.17" y="1034.5" />
+              <mxPoint x="1263.17" y="1300" />
+            </Array>
+            <mxPoint x="1048" y="1282.57" as="sourcePoint" />
+            <mxPoint x="1242" y="1546.57" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wf5nsxazFibKH-Su1kQ4-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C55A11;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;spacingRight=6;fontSize=11" value="&lt;b&gt;&lt;font color=&quot;#843C0C&quot;&gt;AUTOMATIONS&lt;/font&gt;&lt;/b&gt;&lt;br&gt;• Automatic case creation from order task&amp;nbsp;&lt;br&gt;• Notifications" vertex="1">
+          <mxGeometry height="72" width="141" x="1734" y="1127" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
